@@ -1,0 +1,6 @@
+{
+  "name": "KotlinAPK",
+  "description": "KotlinAPK allows users to upload an Android Kotlin project (.zip) or clone a GitHub URL, analyze files, and build/install debug APKs directly on devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
